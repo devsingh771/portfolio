@@ -1,113 +1,133 @@
 {
   "profile": {
-    "name": "Anshul Dev",
-    "tagline": "A Graphic Designer & Web Developer trying to understand the dark arts of Backend. Because who needs sleep, right?",
-    "email": "ianshulgora@gmail.com",
-    "cv_link": "https://example.com/cv.pdf",
-    "about_text": "Sup mate! I’m a Developer who enjoys solving complex problems, creating impactful and user-centered experiences across multiple platforms that are informed by research and data. \n\n I'm probably not the typical designer positioned behind an Illustrator artboard adjusting pixels, but I design. Immersed in stylesheets tweaking font sizes and contemplating layouts is where you'll find me. I'm committed to creating fluent user experiences while staying fashionable. \n\n When it comes to business, first impressions matter, and good website design is the key to capitalizing on them. An excellent site is not judged solely on its looks, but on its functionality and usability as well. My experience as a programmer allows me to come up with intelligent solutions to technical challenges, while at the same time designing sleek and visually appealing websites",
+    "name": "Deepanshu Singh",
+    "tagline": "Software Engineer | Backend Developer | AI & Data Engineer",
+    "email": "deepanshusingh3222@gmail.com",
+    "phone": "+91-8171821933",
+    "location": "Noida/Delhi NCR, India",
+    "cv_link": "#",
+    "about_summary": "I'm a Software Engineer specializing in building scalable backend systems and AI-powered solutions. I design production-ready applications, manage big data pipelines, and integrate intelligent agent architectures on the cloud.",
+    "current_focus": "Backend architectures, AI Agents.",
+    "currently_learning": "Advanced LLMs, Agentic RAG",
+    "open_to": "Software, Backend, AI Agent and Data Engineer roles.",
     "socials": {
-      "instagram": "https://instagram.com/ianshulgora",
-      "twitter": "https://twitter.com/ianshulgora",
-      "linkedin": "https://in.linkedin.com/in/anshul-gora"
+      "linkedin": "https://www.linkedin.com/in/deepanshu-singh-40b9bb1a5/",
+      "github": "https://github.com/devsingh771",
+      "email": "mailto:deepanshusingh3222@gmail.com",
+      "phone": "tel:+918171821933"
     }
   },
-  "projects": [
+  "tech_stack": [
     {
-      "title": "The DailyDose",
-      "content": "The DailyDose is a news website that provides the latest news and updates from around the world. It is a one-stop destination for all your news needs.",
-      "url": "https://thedailydose.netlify.app/",
-      "tech": "#react #newsapi #bootstrap",
-      "img": "project-news.png"
+      "category": "Languages",
+      "skills": ["Python", "Java", "SQL", "Linux"]
     },
     {
-      "title": "Fitness Junction",
-      "content": "Fitness Junction is Comprehensive library of exercises catering to all fitness enthusiasts. It can be used by anyone who wants to get fit and healthy.",
-      "url": "https://fitnessjunction.netlify.app/",
-      "tech": "#react #nodejs #firebase",
-      "img": "project-fj.png"
+      "category": "Backend & Web",
+      "skills": ["FastAPI", "Django","Spring Boot", "REST APIs", "MySQL", "Microservices","JWT"]
     },
     {
-      "title": "Trippy Travels",
-      "content": "Trippy Travels is a travel website that provides the best travel destinations and travel packages. Most of the travel packages are customizable and can be tailored to the needs of the customer.",
-      "url": "https://trippytravels.netlify.app/",
-      "tech": "#react #UI/UX",
-      "img": "project-trippy.png"
+      "category": "AI & Data Eng",
+      "skills": ["LangGraph", "LangChain", "RAG", "FAISS", "PySpark", "Google Gemini", "Sentence-Transformers"]
     },
     {
-      "title": "Movies Hub",
-      "content": "Movies Hub is a movie info website that provides the latest movies and TV shows related information. It is a one-stop destination for all your movie needs.",
-      "url": "https://movieshubtime.netlify.app/",
-      "tech": "#react #moviesapi #contextapi",
-      "img": "project-movies.png"
-    }
-  ],
-  "testimonials": [
-    {
-      "name": "Aryan Consultant",
-      "company": "Web Developer",
-      "review": "Got Portfolio designed by Anshul, Results are Outstanding. Professional and always delivers on time.",
-      "avatar": "avatar-1.jpg"
+      "category": "Cloud & DevOps",
+      "skills": ["AWS", "Docker", "EKS", "Jenkins", "Puppet", "CI/CD"]
     },
     {
-      "name": "Tejasva Coder",
-      "company": "Educational Youtuber",
-      "review": "He is a great designer and a great person to work with. Professional and always delivers on time.",
-      "avatar": "avatar-2.jpg"
-    },
-    {
-      "name": "Arihant Super",
-      "company": "Data Analyst",
-      "review": "Anshul is a great communicator and an even better designer. Highly recommended!",
-      "avatar": "avatar-3.jpg"
+      "category": "Tools & Monitoring",
+      "skills": [ "JIRA", "Git", "GitHub", "Maven"]
     }
   ],
   "experience": [
     {
-      "title": "Web Developer",
-      "company": "Freelance",
-      "duration": "2020 - Present",
-      "description": "Developed responsive websites and web applications using React, Node.js, and modern web technologies. Collaborated with clients to deliver user-centered designs and functional solutions.",
-      "tags": ["React", "JavaScript", "Bootstrap", "Nodejs", "Firebase"]
+      "title": "Programmer Analyst",
+      "company": "Cognizant",
+      "location": "Hyderabad, India",
+      "duration": "July 2025 – Present (1 Year)",
+      "description": "Supported and troubleshot enterprise applications and backend services across cloud-based environments, resolving application issues and production incidents to maintain reliable service operation. Worked with Python and Java-based backend services to investigate application errors, analyze logs, troubleshoot failures, and support defect resolution. Developed Python and Shell scripts to automate application health checks and log analysis. Used SQL and PySpark to query, process, and analyze large-scale application data for troubleshooting and analysis. Supported application upgrades and migrations by performing validation and resolving issues during application changes. Investigated recurring production issues, performed Root Cause Analysis (RCA), and collaborated with relevant teams to improve application reliability.",
+      "tags": ["Python", "Java", "AWS", "Splunk", "PySpark", "SQL", "Shell Automation", "CI/CD", "RCA"]
     },
     {
-      "title": "Graphic Designer",
-      "company": "Self-Employed",
-      "duration": "2018 - Present",
-      "description": "Created visual content for various projects including logos, branding, and UI/UX designs. Utilized tools like Adobe Illustrator and Photoshop to produce high-quality graphics.",
-      "tags": ["Illustrator", "Photoshop", "UI/UX", "Branding"]
+      "title": "Software Analyst Intern",
+      "company": "Cognizant",
+      "location": "Chennai, India",
+      "duration": "Feb 2025 – June 2025",
+      "description": "Gained hands-on exposure to enterprise applications and AWS cloud services including EC2, S3, and IAM, learning how applications are developed, deployed, and supported across environments. Assisted development and deployment activities by understanding CI/CD pipelines, Linux systems, application configurations, and basic troubleshooting of build and deployment issues.",
+      "tags": ["Java", "AWS", "CI/CD", "Linux", "Splunk", "SQL"]
     },
     {
-      "title": "Backend Developer Intern",
-      "company": "Tech Startup",
-      "duration": "2019 - 2020",
-      "description": "Assisted in building server-side logic and database management. Gained experience in backend technologies and contributed to project development.",
-      "tags": ["Python", "Database", "SQL", "APIs"]
+      "title": "Java Developer Intern",
+      "company": "Scoreme Solutions",
+      "location": "Gurugram, India",
+      "duration": "Aug 2023 – Sept 2023",
+      "description": "Developed efficient REST APIs in Java to facilitate seamless communication between software components, enhancing system integration by 30%. Implemented business logic in Java and wrote optimized SQL queries to handle data retrieval and persistence efficiently.",
+      "tags": ["Java", "Spring Boot", "REST APIs", "SQL", "Database Optimization"]
     }
   ],
-  "services": [
+  "projects": [
     {
-      "title": "Website Development",
-      "description": "Building responsive and dynamic websites using modern web technologies like React, Node.js, and more."
+      "title": "AI Travel Planner - Autonomous Agentic Travel Assistant",
+      "content": "An intelligent, multi-provider AI travel assistant built with LangGraph, FastAPI, and Streamlit. Coordinates external tools for live weather forecasts, Google Places discovery, Tavily search fallback, currency conversion, trip budgeting, and a server-side photo streaming proxy to generate comprehensive dual itineraries (Plan A & Plan B).",
+      "url": "https://github.com/devsingh771/AI_Trip_Planner",
+      "live_url": "https://aitripplanner-b3cdaybt9ejbpezotztucz.streamlit.app/",
+      "tech": "#LangGraph #FastAPI #Streamlit #Docker #Gemini #Agents",
+      "img": "project-tripplanner.png"
     },
     {
-      "title": "UI/UX Designing",
-      "description": "Creating intuitive and visually appealing user interfaces for landing pages, product pages, and portfolios."
+      "title": "Simple RAG App",
+      "content": "A Retrieval-Augmented Generation (RAG) application enabling fast, accurate Q&A over PDF documents. Powered by Google Gemini streaming inference, LangChain, Sentence-Transformers, and FAISS in-memory vector store with deduplication and conversational memory.",
+      "url": "https://github.com/devsingh771/AI_RAG_Project",
+      "live_url": "https://airagproject-vijtawpvpubrfdtuxhxgbc.streamlit.app/",
+      "tech": "#RAG #Gemini #LangChain #FAISS #Streamlit #Python",
+      "img": "project-rag.png"
     },
     {
-      "title": "SEO Optimization",
-      "description": "Improving website visibility and search engine rankings through effective SEO strategies."
+      "title": "Scalable Fullstack E-Commerce Platform",
+      "content": "Production-ready e-commerce platform with Spring Boot REST APIs and optimized MySQL database indexing. Implemented transaction-safe checkout flows cutting processing delays by 25%, secure RBAC authentication with Spring Security and JWT, and a responsive React UI improving user retention by 35%.",
+      "url": "https://github.com/devsingh771/Fullstack-Ecommerce-website",
+      "tech": "#SpringBoot #React #MySQL #SpringSecurity #JWT #REST",
+      "img": "project-ecommerce.png"
     },
     {
-      "title": "Digital Marketing",
-      "description": "Promoting brands and products through various digital channels to reach target audiences."
+      "title": "DevOps CI/CD Platform & Container Pipeline",
+      "content": "Automated end-to-end building, testing, and deployment pipeline using Jenkins, Docker, and AWS CodePipeline. Automated provisioning of AWS EC2 instances, IAM roles, and VPC resources using Terraform with Git push triggers, Docker-in-Docker containerization, and Bash automation scripts.",
+      "url": "https://github.com/devsingh771/Logistics-manager",
+      "tech": "#Terraform #AWS #Docker #Jenkins #CI/CD #Linux #Bash",
+      "img": "project-trippy.png"
+    }
+  ],
+  "education": {
+    "degree": "B.Tech in Electronics & Communication Engineering",
+    "institution": "Maharaja Surajmal Institute of Technology",
+    "location": "Janakpuri, Delhi",
+    "duration": "2021 – 2025",
+    "score": "CGPA: 8.2"
+  },
+  "certifications": [
+    {
+      "name": "Microsoft CyberSuraksha",
+      "issuer": "Microsoft",
+      "icon": "fa-brands fa-microsoft",
+      "url": "https://drive.google.com/file/d/1ZoRQAOwcwJJsPz5fvR_wXGRZsD0g1E0r/view"
     },
     {
-      "title": "Social Media Marketing",
-      "description": "Managing social media presence and campaigns to engage users and build brand awareness."
+      "name": "AWS Cloud Practitioner",
+      "issuer": "Udemy",
+      "icon": "fa-brands fa-aws",
+      "url": "https://udemy-certificate.s3.amazonaws.com/pdf/UC-da01c805-d4b9-45b1-94d4-a1e3672c36f6.pdf"
     },
     {
-      "title": "Content Writing",
-      "description": "Crafting compelling and SEO-friendly content for websites, blogs, and marketing materials."
+      "name": "SpringBoot",
+      "issuer": "Udemy",
+      "icon": "fa-solid fa-leaf",
+      "url": "https://udemy-certificate.s3.amazonaws.com/pdf/UC-937171da-0960-4d36-8634-375a97a58643.pdf"
+    },
+    {
+      "name": "Java Developer Internship",
+      "issuer": "Scoreme Solutions",
+      "icon": "fa-solid fa-code",
+      "url": "https://drive.google.com/file/d/1Y30zNRrfdRg0mzMesVzh_QsW1DSzlJf7/view"
     }
   ]
 }

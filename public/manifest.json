@@ -1,6 +1,6 @@
 {
-  "short_name": "Anshul Gora",
-  "name": "Anshul Portfolio",
+  "short_name": "Deepanshu",
+  "name": "Deepanshu Singh Portfolio",
   "icons": [
     {
       "src": "favicon.ico",
@@ -10,6 +10,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#10100e",
+  "background_color": "#10100e"
 }

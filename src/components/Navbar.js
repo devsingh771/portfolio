@@ -10,7 +10,7 @@ export default function Navbar() {
         to="home"
         spy={true}
         smooth={true}
-        offset={-70} // Adjust the offset if you have a fixed navbar
+        offset={-70}
         duration={500}
       >
         Home
@@ -18,10 +18,32 @@ export default function Navbar() {
       <Link
         className="navbar-link"
         activeClass="active"
+        to="about"
+        spy={true}
+        smooth={true}
+        offset={-70}
+        duration={500}
+      >
+        About
+      </Link>
+      <Link
+        className="navbar-link"
+        activeClass="active"
+        to="experience"
+        spy={true}
+        smooth={true}
+        offset={-70}
+        duration={500}
+      >
+        Experience
+      </Link>
+      <Link
+        className="navbar-link"
+        activeClass="active"
         to="projects"
         spy={true}
         smooth={true}
-        offset={-70} // Adjust the offset if you have a fixed navbar
+        offset={-70}
         duration={500}
       >
         Projects
@@ -29,24 +51,24 @@ export default function Navbar() {
       <Link
         className="navbar-link"
         activeClass="active"
-        to="testimonials"
+        to="skills"
         spy={true}
         smooth={true}
-        offset={-70} // Adjust the offset if you have a fixed navbar
+        offset={-70}
         duration={500}
       >
-        Testimonials
+        Tech Stack
       </Link>
       <Link
         className="navbar-link"
         activeClass="active"
-        to="services"
+        to="education"
         spy={true}
         smooth={true}
-        offset={-70} // Adjust the offset if you have a fixed navbar
+        offset={-70}
         duration={500}
       >
-        Services
+        Education
       </Link>
       <Link
         className="navbar-link"
@@ -54,7 +76,7 @@ export default function Navbar() {
         to="contact"
         spy={true}
         smooth={true}
-        offset={-70} // Adjust the offset if you have a fixed navbar
+        offset={-70}
         duration={500}
       >
         Contact

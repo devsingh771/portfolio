@@ -407,19 +407,13 @@ body {
 .iconred {
   color: var(--icon-color);
 }
-
-.Anshul-link {
-  text-decoration: none;
-  color: var(--text-color);
-  font-weight: 600;
-}
-
-.Anshul-link:hover {
-  text-shadow: 0 0 3px var(--text-color), 0 0 6px var(--text-color);
+.footer-text {
+  color: rgba(255, 255, 227, 0.85);
+  font-size: 1rem;
 }
 
 .skillsdiv {
-  padding: 3% 12%;
+  padding: 4% 12%;
   background-color: var(--bg-color);
   color: var(--text-color);
 }
@@ -429,27 +423,332 @@ body {
   font-weight: 800;
 }
 
-/* BlurOverlay.css */
-.blur-overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(
-    255,
-    255,
-    255,
-    0.001
-  ); /* Reduced the opacity to lowest */
-  backdrop-filter: blur(0.2px); /* Reduced to 0.2 */
-  z-index: 9999; /* Ensure the overlay appears on top of other content */
-  pointer-events: none;
+/* Hero Tagline & Badges */
+.hero-tagline {
+  color: rgba(255, 255, 227, 0.85);
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
 }
 
-.promo-box {
-  padding: 1% 2%;
-  border: 1px solid var(--text-color);
-
-  border-radius: 40px;
+.hero-meta {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
 }
+
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 227, 0.9);
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* About Section Highlights */
+.about-lead {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 227, 0.9);
+}
+
+.about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 12px 16px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border-left: 3px solid #fcb045;
+  border-radius: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.highlight-icon {
+  font-size: 1.25rem;
+  margin-right: 12px;
+  line-height: 1.2;
+}
+
+.highlight-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 227, 0.85);
+}
+
+/* Project Enhancements */
+.project-title {
+  font-size: 1.65rem;
+  color: var(--text-color);
+}
+
+.project-description {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 227, 0.8);
+}
+
+.project-tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  background-color: rgba(253, 29, 29, 0.12);
+  border: 1px solid rgba(253, 29, 29, 0.35);
+  color: #ff9999;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Tech Stack Cards */
+.techstack-card {
+  background-color: #0d0d0c;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  color: var(--text-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.techstack-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(252, 176, 69, 0.5);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.tech-category-icon {
+  font-size: 1.3rem;
+  color: #fcb045;
+}
+
+.tech-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  font-size: 0.85rem;
+  color: var(--text-color);
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.tech-badge:hover {
+  background-color: rgba(252, 176, 69, 0.15);
+  border-color: #fcb045;
+  color: #fff;
+}
+
+/* Education & Certifications */
+.educationdiv {
+  padding: 4% 12%;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.educationdiv h1 {
+  font-size: 2.3rem;
+  font-weight: 800;
+}
+
+.education-card {
+  background-color: #0d0d0c;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  color: var(--text-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.edu-icon {
+  color: #fcb045;
+}
+
+.cert-item {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cert-item:hover {
+  transform: translateY(-2px);
+  border-color: rgba(252, 176, 69, 0.5);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.cert-name {
+  font-size: 0.95rem;
+  color: var(--text-color);
+}
+
+.cert-link-icon {
+  color: rgba(255, 255, 227, 0.4);
+  font-size: 0.75rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.cert-item:hover .cert-link-icon {
+  color: #fcb045;
+  transform: translate(2px, -2px);
+}
+
+.cert-view-badge {
+  font-size: 0.75rem;
+  color: #fcb045;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+.cert-item:hover .cert-view-badge {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* Experience Metadata */
+.experience-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 4px;
+  font-size: 0.92rem;
+}
+
+.experience-company {
+  color: #fcb045;
+  font-weight: 600;
+}
+
+.experience-location {
+  color: rgba(255, 255, 227, 0.7);
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 1.2rem;
+}
+
+.project-live-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: #34d399;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #10b981;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  animation: livePulseAnim 2s infinite;
+}
+
+@keyframes livePulseAnim {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 7px rgba(16, 185, 129, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+  }
+}
+
+.btn-live {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 700;
+  padding: 9px 20px;
+  background: linear-gradient(135deg, #fd1d1d 0%, #fcb045 100%);
+  color: #ffffff !important;
+  border: none;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 10px rgba(253, 29, 29, 0.25);
+}
+
+.btn-live:hover {
+  opacity: 0.95;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 16px rgba(253, 29, 29, 0.45);
+  color: #ffffff !important;
+}
+
+.btn-code {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 700;
+  padding: 8px 20px;
+  background-color: transparent;
+  color: var(--text-color) !important;
+  border: 1px solid var(--border-color);
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.btn-code:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: var(--text-color);
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .taglinediv h1 {
+    font-size: 3rem;
+  }
+  .hero-tagline {
+    font-size: 1.1rem;
+  }
+  .projectsdiv,
+  .experiencediv,
+  .skillsdiv,
+  .educationdiv,
+  .connectdiv,
+  .aboutdiv {
+    padding: 6% 6%;
+  }
+}
+
+

@@ -2,55 +2,73 @@ import React, { useState } from "react";
 import data from "../data/content.json";
 
 export default function Experience() {
-  const [expandedIndex, setExpandedIndex] = useState(null);
+  // Start with first experience open by default
+  const [expandedIndices, setExpandedIndices] = useState([0]);
 
   const toggleExpand = (index) => {
-    setExpandedIndex(expandedIndex === index ? null : index);
+    if (expandedIndices.includes(index)) {
+      setExpandedIndices(expandedIndices.filter((i) => i !== index));
+    } else {
+      setExpandedIndices([...expandedIndices, index]);
+    }
   };
 
   return (
-    <div className="container-fluid experiencediv">
+    <div className="container-fluid experiencediv" id="experience">
       <div className="text-center py-4">
-        <h1>Career Highlights</h1>
+        <h1>💼 Professional Experience</h1>
+        <p className="text-muted">Enterprise backend engineering, cloud operations, and platform reliability</p>
       </div>
       <div className="experience-list">
-        {data.experience.map((exp, index) => (
-          <div key={index} className="experience-item">
-            <div
-              className="experience-header"
-              onClick={() => toggleExpand(index)}
-            >
-              <div className="experience-main">
-                <div className="experience-title-section">
-                  <h3 className="experience-title">{exp.title}</h3>
-                  <p className="experience-duration">{exp.duration}</p>
-                </div>
-                <p className="experience-company">{exp.company}</p>
-              </div>
-              <div className="expand-icon">
-                <i
-                  className={`fas fa-chevron-down ${
-                    expandedIndex === index ? "rotated" : ""
-                  }`}
-                ></i>
-              </div>
-            </div>
-            {expandedIndex === index && (
-              <div className="experience-content">
-                <p className="experience-description">{exp.description}</p>
-                {exp.tags && (
-                  <div className="experience-tags">
-                    {exp.tags.map((tag, tagIndex) => (
-                      <span key={tagIndex} className="experience-tag">
-                        {tag}
-                      </span>
-                    ))}
+        {data.experience.map((exp, index) => {
+          const isExpanded = expandedIndices.includes(index);
+          return (
+            <div key={index} className={`experience-item ${isExpanded ? "active" : ""}`}>
+              <div
+                className="experience-header"
+                onClick={() => toggleExpand(index)}
+              >
+                <div className="experience-main">
+                  <div className="experience-title-section">
+                    <h3 className="experience-title">{exp.title}</h3>
+                    <span className="experience-duration">{exp.duration}</span>
                   </div>
-                )}
+                  <div className="experience-meta">
+                    <span className="experience-company">
+                      <i className="fa-solid fa-building me-1"></i> {exp.company}
+                    </span>
+                    {exp.location && (
+                      <span className="experience-location ms-3">
+                        <i className="fa-solid fa-location-dot me-1 text-danger"></i> {exp.location}
+                      </span>
+                    )}
+                  </div>
+                </div>
+                <div className="expand-icon">
+                  <i
+                    className={`fas fa-chevron-down ${
+                      isExpanded ? "rotated" : ""
+                    }`}
+                  ></i>
+                </div>
               </div>
-            )}
-          </div>
-        ))}
+              {isExpanded && (
+                <div className="experience-content">
+                  <p className="experience-description">{exp.description}</p>
+                  {exp.tags && (
+                    <div className="experience-tags">
+                      {exp.tags.map((tag, tagIndex) => (
+                        <span key={tagIndex} className="experience-tag">
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+          );
+        })}
       </div>
     </div>
   );
