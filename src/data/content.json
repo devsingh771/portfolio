@@ -1,15 +1,15 @@
 {
   "profile": {
     "name": "Deepanshu Singh",
-    "tagline": "Software Automation Test Engineer (SDET) | Backend & AI Developer",
+    "tagline": "Software Automation Test Engineer (SDET)",
     "email": "deepanshusingh3222@gmail.com",
     "phone": "+91-8171821933",
     "location": "Noida/Delhi NCR, India",
     "cv_link": "#",
-    "about_summary": "I'm a Software Automation Test Engineer & Developer specializing in end-to-end UI and API test automation, scalable backend APIs, and AI-powered applications. I design resilient Playwright and Selenium frameworks, integrate automated test suites into CI/CD pipelines, and build production-ready FastAPI, Spring Boot, and LLM/RAG systems.",
+    "about_summary": "I'm a Software Automation Test Engineer & Developer specializing in end-to-end UI and API test automation, and AI-powered applications. I design resilient Playwright and Selenium frameworks, integrate automated test suites into CI/CD pipelines.",
     "current_focus": "UI/API Test Automation, Playwright & Selenium Frameworks, AI Agents.",
     "currently_learning": "Agentic AI, MCP, Advanced LLM Systems",
-    "open_to": "SDET, QA Automation, Software, and Backend/AI Engineer roles.",
+    "open_to": "SDET, QA Automation, AI testing.",
     "socials": {
       "linkedin": "https://www.linkedin.com/in/deepanshu-singh-40b9bb1a5/",
       "github": "https://github.com/devsingh771",
@@ -45,7 +45,7 @@
       "company": "Cognizant",
       "location": "Hyderabad, India",
       "duration": "July 2025 – Present (1 Year)",
-      "description": "UI Test Automation: Designed and maintained Selenium WebDriver with Java automation scripts using TestNG, Maven, and Page Object Model (POM) for enterprise web applications, automating smoke, sanity, and regression suites across cross-browser environments to accelerate release cycles. Manual & Functional Testing: Authored and executed test plans, test cases, and RTM across SDLC/STLC in Agile/Scrum sprints, performing functional, UI, and end-to-end validation while logging and tracking defects in JIRA. API, DB & CI/CD Validation: Performed REST API testing using Postman and RestAssured, validated backend data integrity with SQL queries, and integrated automated suites into Jenkins CI/CD pipelines for nightly test execution.",
+      "description": "**UI Test Automation:** Designed and maintained **Selenium WebDriver** with **Java** automation scripts using **TestNG**, **Maven**, and **Page Object Model (POM)** for enterprise web applications, automating **smoke, sanity, and regression suites** across **cross-browser** environments to accelerate release cycles. **Manual & Functional Testing:** Authored and executed **test plans, test cases, and RTM** across **SDLC/STLC** in **Agile/Scrum** sprints, performing **functional, UI, and end-to-end validation** while logging and tracking defects in **JIRA**. **API, DB & CI/CD Validation:** Performed **REST API testing** using **Postman** and **RestAssured**, validated backend data integrity with **SQL queries**, and integrated automated suites into **Jenkins CI/CD pipelines** for nightly test execution.",
       "tags": ["Selenium WebDriver", "Java", "TestNG", "POM", "Maven", "Postman", "RestAssured", "SQL", "Jenkins", "JIRA", "Agile"]
     },
     {
@@ -53,7 +53,7 @@
       "company": "Cognizant",
       "location": "Chennai, India",
       "duration": "Feb 2025 – June 2025 (6 Months)",
-      "description": "Gained hands-on training in Software Testing (SDLC/STLC) and Java, designing manual test scenarios, executing regression test cases, and reporting defects in JIRA across staging environments. Built foundational Selenium WebDriver and JUnit/TestNG automation scripts and assisted with Jenkins CI/CD test runs, Git version control, and basic API verification using Postman.",
+      "description": "Gained hands-on training in **Software Testing (SDLC/STLC)** and **Java**, designing **manual test scenarios**, executing **regression test cases**, and reporting defects in **JIRA** across staging environments. Built foundational **Selenium WebDriver** and **JUnit/TestNG** automation scripts and assisted with **Jenkins CI/CD** test runs, **Git** version control, and basic **API verification** using **Postman**.",
       "tags": ["Java", "Selenium WebDriver", "JUnit", "TestNG", "SDLC/STLC", "JIRA", "Postman", "Jenkins", "Git"]
     },
     {
@@ -61,7 +61,7 @@
       "company": "Scoreme Solutions",
       "location": "Gurugram, India",
       "duration": "2023 (3 Months)",
-      "description": "Developed REST APIs using Java to enable communication between application components and support seamless system integration. Implemented business logic and data persistence in Java, writing and optimizing SQL queries for efficient data retrieval and database operations.",
+      "description": "Developed **REST APIs** using **Java** to enable communication between application components and support seamless system integration. Implemented **business logic** and **data persistence** in **Java**, writing and optimizing **SQL queries** for efficient **data retrieval and database operations**.",
       "tags": ["Java", "REST APIs", "SQL", "Database Optimization"]
     }
   ],
@@ -71,7 +71,7 @@
       "content": "Developed REST APIs using Python, FastAPI, Pydantic, and SQLite to process and structure clinical data, implementing NLP pipelines and medical knowledge graphs for extracting diagnoses, medications, and lab values with JWT authentication. Built a scalable Playwright-Java and TestNG automation framework covering end-to-end UI workflows, REST API testing, and network mocking with thread-safe parallel execution, Page Object Model, externalized JSON test data, Allure failure diagnostics, and GitHub Actions CI integration.",
       "live_url": "https://medcare-lvto.onrender.com/",
       "tech": "#Python #FastAPI #React #Playwright #TestNG #SQLite #JWT #Allure",
-      "img": "project-img-2.jpg"
+      "img": "project-medcare.png"
     },
     {
       "title": "AI Travel Planner",
@@ -94,7 +94,7 @@
       "content": "Built an end-to-end CI/CD pipeline using Jenkins, Docker, and AWS CodePipeline to automate Java application building, testing, and deployment triggered by Git pushes on AWS. Implemented Docker-in-Docker containerization and Bash automation scripts for container builds and deployment workflows.",
       "url": "https://github.com/devsingh771/Logistics-manager",
       "tech": "#AWS #Docker #Jenkins #CI/CD #Linux #Maven #Bash",
-      "img": "project-trippy.png"
+      "img": "project-cicd.png"
     }
   ],
   "education": {
