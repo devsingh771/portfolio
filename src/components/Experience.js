@@ -69,10 +69,10 @@ export default function Experience() {
                   {Array.isArray(exp.description) ? (
                     <div className="experience-points">
                       {exp.description.map((point, pIdx) => (
-                        <p key={pIdx} className="experience-description experience-point">
+                        <div key={pIdx} className="experience-description experience-point">
                           <span className="point-bullet">•</span>
-                          {renderHighlightedText(point)}
-                        </p>
+                          <span>{renderHighlightedText(point)}</span>
+                        </div>
                       ))}
                     </div>
                   ) : (
