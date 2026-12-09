@@ -1,6 +1,18 @@
 import React, { useState } from "react";
 import data from "../data/content.json";
 
+function renderHighlightedText(text) {
+  return text.split(/(\*\*.*?\*\*)/g).map((part, idx) =>
+    part.startsWith("**") && part.endsWith("**") ? (
+      <span key={idx} className="exp-highlight">
+        {part.slice(2, -2)}
+      </span>
+    ) : (
+      part
+    )
+  );
+}
+
 export default function Experience() {
   // Start with first experience open by default
   const [expandedIndices, setExpandedIndices] = useState([0]);
@@ -54,7 +66,20 @@ export default function Experience() {
               </div>
               {isExpanded && (
                 <div className="experience-content">
-                  <p className="experience-description">{exp.description}</p>
+                  {Array.isArray(exp.description) ? (
+                    <div className="experience-points">
+                      {exp.description.map((point, pIdx) => (
+                        <p key={pIdx} className="experience-description experience-point">
+                          <span className="point-bullet">•</span>
+                          {renderHighlightedText(point)}
+                        </p>
+                      ))}
+                    </div>
+                  ) : (
+                    <p className="experience-description">
+                      {renderHighlightedText(exp.description)}
+                    </p>
+                  )}
                   {exp.tags && (
                     <div className="experience-tags">
                       {exp.tags.map((tag, tagIndex) => (
