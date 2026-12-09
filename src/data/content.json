@@ -45,7 +45,11 @@
       "company": "Cognizant",
       "location": "Hyderabad, India",
       "duration": "July 2025 – Present (1 Year)",
-      "description": "**UI Test Automation:** Designed and maintained **Selenium WebDriver** with **Java** automation scripts using **TestNG**, **Maven**, and **Page Object Model (POM)** for enterprise web applications, automating **smoke, sanity, and regression suites** across **cross-browser** environments to accelerate release cycles. **Manual & Functional Testing:** Authored and executed **test plans, test cases, and RTM** across **SDLC/STLC** in **Agile/Scrum** sprints, performing **functional, UI, and end-to-end validation** while logging and tracking defects in **JIRA**. **API, DB & CI/CD Validation:** Performed **REST API testing** using **Postman** and **RestAssured**, validated backend data integrity with **SQL queries**, and integrated automated suites into **Jenkins CI/CD pipelines** for nightly test execution.",
+      "description": [
+        "**UI Test Automation:** Designed and maintained **Selenium WebDriver** with **Java** automation scripts using **TestNG**, **Maven**, and **Page Object Model (POM)** for enterprise web applications, automating **smoke, sanity, and regression suites** across **cross-browser** environments to accelerate release cycles.",
+        "**Manual & Functional Testing:** Authored and executed **test plans, test cases, and RTM** across **SDLC/STLC** in **Agile/Scrum** sprints, performing **functional, UI, and end-to-end validation** while logging and tracking defects in **JIRA**.",
+        "**API, DB & CI/CD Validation:** Performed **REST API testing** using **Postman** and **RestAssured**, validated backend data integrity with **SQL queries**, and integrated automated suites into **Jenkins CI/CD pipelines** for nightly test execution."
+      ],
       "tags": ["Selenium WebDriver", "Java", "TestNG", "POM", "Maven", "Postman", "RestAssured", "SQL", "Jenkins", "JIRA", "Agile"]
     },
     {

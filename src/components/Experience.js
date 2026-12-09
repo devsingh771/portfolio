@@ -66,9 +66,20 @@ export default function Experience() {
               </div>
               {isExpanded && (
                 <div className="experience-content">
-                  <p className="experience-description">
-                    {renderHighlightedText(exp.description)}
-                  </p>
+                  {Array.isArray(exp.description) ? (
+                    <div className="experience-points">
+                      {exp.description.map((point, pIdx) => (
+                        <p key={pIdx} className="experience-description experience-point">
+                          <span className="point-bullet">•</span>
+                          {renderHighlightedText(point)}
+                        </p>
+                      ))}
+                    </div>
+                  ) : (
+                    <p className="experience-description">
+                      {renderHighlightedText(exp.description)}
+                    </p>
+                  )}
                   {exp.tags && (
                     <div className="experience-tags">
                       {exp.tags.map((tag, tagIndex) => (
