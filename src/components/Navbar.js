@@ -1,0 +1,86 @@
+import React from "react";
+import { Link } from "react-scroll";
+
+export default function Navbar() {
+  return (
+    <div className="container-fluid text-center navbardiv sticky-top">
+      <Link
+        className="navbar-link"
+        activeClass="active"
+        to="home"
+        spy={true}
+        smooth={true}
+        offset={-70}
+        duration={500}
+      >
+        Home
+      </Link>
+      <Link
+        className="navbar-link"
+        activeClass="active"
+        to="about"
+        spy={true}
+        smooth={true}
+        offset={-70}
+        duration={500}
+      >
+        About
+      </Link>
+      <Link
+        className="navbar-link"
+        activeClass="active"
+        to="experience"
+        spy={true}
+        smooth={true}
+        offset={-70}
+        duration={500}
+      >
+        Experience
+      </Link>
+      <Link
+        className="navbar-link"
+        activeClass="active"
+        to="projects"
+        spy={true}
+        smooth={true}
+        offset={-70}
+        duration={500}
+      >
+        Projects
+      </Link>
+      <Link
+        className="navbar-link"
+        activeClass="active"
+        to="skills"
+        spy={true}
+        smooth={true}
+        offset={-70}
+        duration={500}
+      >
+        Tech Stack
+      </Link>
+      <Link
+        className="navbar-link"
+        activeClass="active"
+        to="education"
+        spy={true}
+        smooth={true}
+        offset={-70}
+        duration={500}
+      >
+        Education
+      </Link>
+      <Link
+        className="navbar-link"
+        activeClass="active"
+        to="contact"
+        spy={true}
+        smooth={true}
+        offset={-70}
+        duration={500}
+      >
+        Contact
+      </Link>
+    </div>
+  );
+}
