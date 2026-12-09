@@ -9,7 +9,7 @@ export default function Connect() {
     <div className="container-fluid connectdiv" id="contact">
       <div className="text-center py-4">
         <h1>📬 Let's Connect!</h1>
-        <p className="text-muted">Open to opportunities in Software, Backend, AI Agent, Cloud, and Data Engineering</p>
+        <p className="text-muted">Open to opportunities in SDET, QA Automation, Software, and Backend/AI Engineering</p>
       </div>
 
       <div className="row justify-content-center">

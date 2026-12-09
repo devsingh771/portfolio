@@ -19,7 +19,7 @@ export default function Projects() {
     <div className="container-fluid projectsdiv" id="projects">
       <div className="text-center mb-4">
         <h1>📂 Highlighted Projects</h1>
-        <p className="text-muted">Production-ready AI agents, scalable backend systems, and DevOps automation</p>
+        <p className="text-muted">Clinical AI platforms, Playwright automation frameworks, agentic AI apps, and CI/CD pipelines</p>
       </div>
 
       {data.projects.map((project, index) => (

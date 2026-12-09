@@ -17,7 +17,7 @@ export default function Experience() {
     <div className="container-fluid experiencediv" id="experience">
       <div className="text-center py-4">
         <h1>💼 Professional Experience</h1>
-        <p className="text-muted">Enterprise backend engineering, cloud operations, and platform reliability</p>
+        <p className="text-muted">Test automation, QA engineering, API validation, and backend development</p>
       </div>
       <div className="experience-list">
         {data.experience.map((exp, index) => {

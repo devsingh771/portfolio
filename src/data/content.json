@@ -1,15 +1,15 @@
 {
   "profile": {
     "name": "Deepanshu Singh",
-    "tagline": "Software Engineer | Backend Developer | AI & Data Engineer",
+    "tagline": "Software Automation Test Engineer (SDET) | Backend & AI Developer",
     "email": "deepanshusingh3222@gmail.com",
     "phone": "+91-8171821933",
     "location": "Noida/Delhi NCR, India",
     "cv_link": "#",
-    "about_summary": "I'm a Software Engineer specializing in building scalable backend systems and AI-powered solutions. I design production-ready applications, manage big data pipelines, and integrate intelligent agent architectures on the cloud.",
-    "current_focus": "Backend architectures, AI Agents.",
-    "currently_learning": "Advanced LLMs, Agentic RAG",
-    "open_to": "Software, Backend, AI Agent and Data Engineer roles.",
+    "about_summary": "I'm a Software Automation Test Engineer & Developer specializing in end-to-end UI and API test automation, scalable backend APIs, and AI-powered applications. I design resilient Playwright and Selenium frameworks, integrate automated test suites into CI/CD pipelines, and build production-ready FastAPI, Spring Boot, and LLM/RAG systems.",
+    "current_focus": "UI/API Test Automation, Playwright & Selenium Frameworks, AI Agents.",
+    "currently_learning": "Agentic AI, MCP, Advanced LLM Systems",
+    "open_to": "SDET, QA Automation, Software, and Backend/AI Engineer roles.",
     "socials": {
       "linkedin": "https://www.linkedin.com/in/deepanshu-singh-40b9bb1a5/",
       "github": "https://github.com/devsingh771",
@@ -20,80 +20,80 @@
   "tech_stack": [
     {
       "category": "Languages",
-      "skills": ["Python", "Java", "SQL", "Linux"]
+      "skills": ["Python", "Java", "JavaScript", "TypeScript", "SQL", "Linux", "MySQL", "PostgreSQL"]
     },
     {
-      "category": "Backend & Web",
-      "skills": ["FastAPI", "Django","Spring Boot", "REST APIs", "MySQL", "Microservices","JWT"]
+      "category": "Test Automation",
+      "skills": ["Playwright", "Selenium WebDriver", "Pytest", "TestNG", "JUnit", "POM", "FastAPI", "Spring Boot", "ReactJS"]
     },
     {
-      "category": "AI & Data Eng",
-      "skills": ["LangGraph", "LangChain", "RAG", "FAISS", "PySpark", "Google Gemini", "Sentence-Transformers"]
+      "category": "QA & API Testing",
+      "skills": ["SDLC", "STLC", "Agile", "Postman", "RestAssured", "REST API", "Cross-Browser & E2E Testing", "Regression Testing"]
     },
     {
-      "category": "Cloud & DevOps",
-      "skills": ["AWS", "Docker", "EKS", "Jenkins", "Puppet", "CI/CD"]
+      "category": "AI & LLM",
+      "skills": ["LangChain", "LangGraph", "Agentic AI", "LLM", "MCP", "RAG", "VectorDB", "Google Gemini"]
     },
     {
-      "category": "Tools & Monitoring",
-      "skills": [ "JIRA", "Git", "GitHub", "Maven"]
+      "category": "Cloud & Tools",
+      "skills": ["CI/CD", "Jenkins", "Git", "GitHub", "Docker", "AWS", "JIRA", "Bug Tracking", "Maven"]
     }
   ],
   "experience": [
     {
-      "title": "Programmer Analyst",
+      "title": "Software Automation Test Engineer",
       "company": "Cognizant",
       "location": "Hyderabad, India",
       "duration": "July 2025 – Present (1 Year)",
-      "description": "Supported and troubleshot enterprise applications and backend services across cloud-based environments, resolving application issues and production incidents to maintain reliable service operation. Worked with Python and Java-based backend services to investigate application errors, analyze logs, troubleshoot failures, and support defect resolution. Developed Python and Shell scripts to automate application health checks and log analysis. Used SQL and PySpark to query, process, and analyze large-scale application data for troubleshooting and analysis. Supported application upgrades and migrations by performing validation and resolving issues during application changes. Investigated recurring production issues, performed Root Cause Analysis (RCA), and collaborated with relevant teams to improve application reliability.",
-      "tags": ["Python", "Java", "AWS", "Splunk", "PySpark", "SQL", "Shell Automation", "CI/CD", "RCA"]
+      "description": "UI Test Automation: Designed and maintained Selenium WebDriver with Java automation scripts using TestNG, Maven, and Page Object Model (POM) for enterprise web applications, automating smoke, sanity, and regression suites across cross-browser environments to accelerate release cycles. Manual & Functional Testing: Authored and executed test plans, test cases, and RTM across SDLC/STLC in Agile/Scrum sprints, performing functional, UI, and end-to-end validation while logging and tracking defects in JIRA. API, DB & CI/CD Validation: Performed REST API testing using Postman and RestAssured, validated backend data integrity with SQL queries, and integrated automated suites into Jenkins CI/CD pipelines for nightly test execution.",
+      "tags": ["Selenium WebDriver", "Java", "TestNG", "POM", "Maven", "Postman", "RestAssured", "SQL", "Jenkins", "JIRA", "Agile"]
     },
     {
-      "title": "Software Analyst Intern",
+      "title": "Software Testing Intern",
       "company": "Cognizant",
       "location": "Chennai, India",
-      "duration": "Feb 2025 – June 2025",
-      "description": "Gained hands-on exposure to enterprise applications and AWS cloud services including EC2, S3, and IAM, learning how applications are developed, deployed, and supported across environments. Assisted development and deployment activities by understanding CI/CD pipelines, Linux systems, application configurations, and basic troubleshooting of build and deployment issues.",
-      "tags": ["Java", "AWS", "CI/CD", "Linux", "Splunk", "SQL"]
+      "duration": "Feb 2025 – June 2025 (6 Months)",
+      "description": "Gained hands-on training in Software Testing (SDLC/STLC) and Java, designing manual test scenarios, executing regression test cases, and reporting defects in JIRA across staging environments. Built foundational Selenium WebDriver and JUnit/TestNG automation scripts and assisted with Jenkins CI/CD test runs, Git version control, and basic API verification using Postman.",
+      "tags": ["Java", "Selenium WebDriver", "JUnit", "TestNG", "SDLC/STLC", "JIRA", "Postman", "Jenkins", "Git"]
     },
     {
       "title": "Java Developer Intern",
       "company": "Scoreme Solutions",
       "location": "Gurugram, India",
-      "duration": "Aug 2023 – Sept 2023",
-      "description": "Developed efficient REST APIs in Java to facilitate seamless communication between software components, enhancing system integration by 30%. Implemented business logic in Java and wrote optimized SQL queries to handle data retrieval and persistence efficiently.",
-      "tags": ["Java", "Spring Boot", "REST APIs", "SQL", "Database Optimization"]
+      "duration": "2023 (3 Months)",
+      "description": "Developed REST APIs using Java to enable communication between application components and support seamless system integration. Implemented business logic and data persistence in Java, writing and optimizing SQL queries for efficient data retrieval and database operations.",
+      "tags": ["Java", "REST APIs", "SQL", "Database Optimization"]
     }
   ],
   "projects": [
     {
-      "title": "AI Travel Planner - Autonomous Agentic Travel Assistant",
-      "content": "An intelligent, multi-provider AI travel assistant built with LangGraph, FastAPI, and Streamlit. Coordinates external tools for live weather forecasts, Google Places discovery, Tavily search fallback, currency conversion, trip budgeting, and a server-side photo streaming proxy to generate comprehensive dual itineraries (Plan A & Plan B).",
+      "title": "MedCare Clinical Platform",
+      "content": "Developed REST APIs using Python, FastAPI, Pydantic, and SQLite to process and structure clinical data, implementing NLP pipelines and medical knowledge graphs for extracting diagnoses, medications, and lab values with JWT authentication. Built a scalable Playwright-Java and TestNG automation framework covering end-to-end UI workflows, REST API testing, and network mocking with thread-safe parallel execution, Page Object Model, externalized JSON test data, Allure failure diagnostics, and GitHub Actions CI integration.",
+      "live_url": "https://medcare-lvto.onrender.com/",
+      "tech": "#Python #FastAPI #React #Playwright #TestNG #SQLite #JWT #Allure",
+      "img": "project-img-2.jpg"
+    },
+    {
+      "title": "AI Travel Planner",
+      "content": "Developed an agentic AI Travel Planner with Python, FastAPI, LangGraph, and Streamlit, integrating LLM-powered workflows with external APIs for weather, Google Places, web search, currency conversion, and automated trip budgeting.",
       "url": "https://github.com/devsingh771/AI_Trip_Planner",
       "live_url": "https://aitripplanner-b3cdaybt9ejbpezotztucz.streamlit.app/",
-      "tech": "#LangGraph #FastAPI #Streamlit #Docker #Gemini #Agents",
+      "tech": "#LLM #LangGraph #FastAPI #AgenticAI #Streamlit #Python",
       "img": "project-tripplanner.png"
     },
     {
-      "title": "Simple RAG App",
-      "content": "A Retrieval-Augmented Generation (RAG) application enabling fast, accurate Q&A over PDF documents. Powered by Google Gemini streaming inference, LangChain, Sentence-Transformers, and FAISS in-memory vector store with deduplication and conversational memory.",
+      "title": "AI RAG App",
+      "content": "Built a RAG-based PDF Q&A application using Google Gemini, LangChain, Sentence-Transformers, and FAISS, implementing document ingestion, embeddings, semantic retrieval, conversational memory, and streaming responses.",
       "url": "https://github.com/devsingh771/AI_RAG_Project",
       "live_url": "https://airagproject-vijtawpvpubrfdtuxhxgbc.streamlit.app/",
-      "tech": "#RAG #Gemini #LangChain #FAISS #Streamlit #Python",
+      "tech": "#RAG #LangChain #GoogleGemini #FAISS #VectorDB #Embeddings",
       "img": "project-rag.png"
     },
     {
-      "title": "Scalable Fullstack E-Commerce Platform",
-      "content": "Production-ready e-commerce platform with Spring Boot REST APIs and optimized MySQL database indexing. Implemented transaction-safe checkout flows cutting processing delays by 25%, secure RBAC authentication with Spring Security and JWT, and a responsive React UI improving user retention by 35%.",
-      "url": "https://github.com/devsingh771/Fullstack-Ecommerce-website",
-      "tech": "#SpringBoot #React #MySQL #SpringSecurity #JWT #REST",
-      "img": "project-ecommerce.png"
-    },
-    {
-      "title": "DevOps CI/CD Platform & Container Pipeline",
-      "content": "Automated end-to-end building, testing, and deployment pipeline using Jenkins, Docker, and AWS CodePipeline. Automated provisioning of AWS EC2 instances, IAM roles, and VPC resources using Terraform with Git push triggers, Docker-in-Docker containerization, and Bash automation scripts.",
+      "title": "DevOps CI/CD Pipeline",
+      "content": "Built an end-to-end CI/CD pipeline using Jenkins, Docker, and AWS CodePipeline to automate Java application building, testing, and deployment triggered by Git pushes on AWS. Implemented Docker-in-Docker containerization and Bash automation scripts for container builds and deployment workflows.",
       "url": "https://github.com/devsingh771/Logistics-manager",
-      "tech": "#Terraform #AWS #Docker #Jenkins #CI/CD #Linux #Bash",
+      "tech": "#AWS #Docker #Jenkins #CI/CD #Linux #Maven #Bash",
       "img": "project-trippy.png"
     }
   ],
@@ -125,7 +125,7 @@
     },
     {
       "name": "Java Developer Internship",
-      "issuer": "Scoreme Solutions",
+      "issuer": "ScoremeSolutions",
       "icon": "fa-solid fa-code",
       "url": "https://drive.google.com/file/d/1Y30zNRrfdRg0mzMesVzh_QsW1DSzlJf7/view"
     }

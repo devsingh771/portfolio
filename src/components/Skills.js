@@ -3,10 +3,10 @@ import data from "../data/content.json";
 
 const categoryIcons = {
   Languages: "fa-solid fa-code",
-  "Backend & Web": "fa-solid fa-server",
-  "AI & Data Eng": "fa-solid fa-brain",
-  "Cloud & DevOps": "fa-solid fa-cloud",
-  "Tools & Monitoring": "fa-solid fa-chart-line",
+  "Test Automation": "fa-solid fa-vial-circle-check",
+  "QA & API Testing": "fa-solid fa-bug-slash",
+  "AI & LLM": "fa-solid fa-brain",
+  "Cloud & Tools": "fa-solid fa-cloud",
 };
 
 export default function Skills() {
